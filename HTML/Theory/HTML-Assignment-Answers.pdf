@@ -1,0 +1,561 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 45 0 R 47 0 R 49 0 R 51 0 R 53 0 R ] /Count 25 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 131 >>
+stream
+BT /F1 28 Tf 125 470 Td (HTML Assignment Answers) Tj ET
+BT /F1 14 Tf 150 435 Td (All questions answered in plain HTML format) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 614 >>
+stream
+BT /F1 18 Tf 54 788 Td (1. HTML Tags and Elements) Tj ET
+BT /F1 11 Tf 54 754 Td (Are HTML tags and elements the same thing\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (No. A tag is the markup written inside angle brackets, while an element includes the) Tj ET
+BT /F1 11 Tf 54 701 Td (opening tag, content, and closing tag.) Tj ET
+BT /F1 11 Tf 54 682 Td () Tj ET
+BT /F1 12 Tf 54 663 Td (Example:) Tj ET
+BT /F1 11 Tf 54 644 Td (<p>This is a paragraph.</p>) Tj ET
+BT /F1 11 Tf 54 625 Td () Tj ET
+BT /F1 11 Tf 54 606 Td (Here, <p> and </p> are tags. The whole line is a paragraph element.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 570 >>
+stream
+BT /F1 18 Tf 54 788 Td (2. Tags and Attributes) Tj ET
+BT /F1 11 Tf 54 754 Td (What are tags and attributes in HTML\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (Tags define HTML elements. Attributes provide extra information about those elements.) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 12 Tf 54 678 Td (Example:) Tj ET
+BT /F1 11 Tf 54 659 Td (<a href="https://example.com" target="_blank">Visit Example</a>) Tj ET
+BT /F1 11 Tf 54 640 Td () Tj ET
+BT /F1 11 Tf 54 621 Td (In this example, <a> is the tag. href and target are attributes.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 590 >>
+stream
+BT /F1 18 Tf 54 788 Td (3. Void Elements) Tj ET
+BT /F1 11 Tf 54 754 Td (What are void elements in HTML\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (Void elements do not have closing tags and cannot contain content.) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 11 Tf 54 678 Td (Examples include <br>, <hr>, <img>, <input>, <meta>, and <link>.) Tj ET
+BT /F1 11 Tf 54 659 Td () Tj ET
+BT /F1 12 Tf 54 640 Td (Example:) Tj ET
+BT /F1 11 Tf 54 621 Td (<img src="photo.jpg" alt="A sample photo">) Tj ET
+BT /F1 11 Tf 54 602 Td (<br>) Tj ET
+BT /F1 11 Tf 54 583 Td (<hr>) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 716 >>
+stream
+BT /F1 18 Tf 54 788 Td (4. HTML Entities) Tj ET
+BT /F1 11 Tf 54 754 Td (What are HTML entities\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (HTML entities are special codes used to display reserved characters and symbols in a) Tj ET
+BT /F1 11 Tf 54 701 Td (webpage.) Tj ET
+BT /F1 11 Tf 54 682 Td () Tj ET
+BT /F1 11 Tf 54 663 Td (EntityOutput) Tj ET
+BT /F1 11 Tf 54 644 Td () Tj ET
+BT /F1 11 Tf 54 625 Td (<<) Tj ET
+BT /F1 11 Tf 54 606 Td () Tj ET
+BT /F1 11 Tf 54 587 Td (>>) Tj ET
+BT /F1 11 Tf 54 568 Td () Tj ET
+BT /F1 11 Tf 54 549 Td (&&) Tj ET
+BT /F1 11 Tf 54 530 Td () Tj ET
+BT /F1 11 Tf 54 511 Td (Non-breaking space) Tj ET
+BT /F1 11 Tf 54 492 Td () Tj ET
+BT /F1 11 Tf 54 473 Td (©©) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 739 >>
+stream
+BT /F1 18 Tf 54 788 Td (5. HTML Lists) Tj ET
+BT /F1 11 Tf 54 754 Td (What are different types of lists in HTML\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (HTML has three main types of lists.) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 11 Tf 54 678 Td (- Ordered list: <ol>) Tj ET
+BT /F1 11 Tf 54 659 Td () Tj ET
+BT /F1 11 Tf 54 640 Td (- Unordered list: <ul>) Tj ET
+BT /F1 11 Tf 54 621 Td () Tj ET
+BT /F1 11 Tf 54 602 Td (- Description list: <dl>) Tj ET
+BT /F1 11 Tf 54 583 Td () Tj ET
+BT /F1 12 Tf 54 564 Td (Example:) Tj ET
+BT /F1 11 Tf 54 545 Td (<ol><li>First</li></ol>) Tj ET
+BT /F1 11 Tf 54 526 Td (<ul><li>Apple</li></ul>) Tj ET
+BT /F1 11 Tf 54 507 Td (<dl><dt>HTML</dt><dd>Markup language</dd></dl>) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 568 >>
+stream
+BT /F1 18 Tf 54 788 Td (6. Class Attribute) Tj ET
+BT /F1 11 Tf 54 754 Td (What is the class attribute in HTML\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (The class attribute is used to give one or more elements a common name. It is mostly) Tj ET
+BT /F1 11 Tf 54 701 Td (used for CSS styling and JavaScript selection.) Tj ET
+BT /F1 11 Tf 54 682 Td () Tj ET
+BT /F1 12 Tf 54 663 Td (Example:) Tj ET
+BT /F1 11 Tf 54 644 Td (<p class="highlight">Important text</p>) Tj ET
+BT /F1 11 Tf 54 625 Td () Tj ET
+BT /F1 11 Tf 54 606 Td (Important text) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 494 >>
+stream
+BT /F1 18 Tf 54 788 Td (7. ID vs Class) Tj ET
+BT /F1 11 Tf 54 754 Td (Difference between id and class attributes) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (idclass) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 11 Tf 54 678 Td (Used for one unique element.Can be used for many elements.) Tj ET
+BT /F1 11 Tf 54 659 Td () Tj ET
+BT /F1 11 Tf 54 640 Td (Selected in CSS with #.Selected in CSS with ..) Tj ET
+BT /F1 11 Tf 54 621 Td () Tj ET
+BT /F1 12 Tf 54 602 Td (Example:) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Length 1116 >>
+stream
+BT /F1 18 Tf 54 788 Td (8. Formatting Tags) Tj ET
+BT /F1 11 Tf 54 754 Td (What are the various formatting tags in HTML\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (Formatting tags are used to change the appearance or meaning of text.) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 11 Tf 54 678 Td (- <b> bold text) Tj ET
+BT /F1 11 Tf 54 659 Td () Tj ET
+BT /F1 11 Tf 54 640 Td (- <strong> important text) Tj ET
+BT /F1 11 Tf 54 621 Td () Tj ET
+BT /F1 11 Tf 54 602 Td (- <i> italic text) Tj ET
+BT /F1 11 Tf 54 583 Td () Tj ET
+BT /F1 11 Tf 54 564 Td (- <em> emphasized text) Tj ET
+BT /F1 11 Tf 54 545 Td () Tj ET
+BT /F1 11 Tf 54 526 Td (- <mark> highlighted text) Tj ET
+BT /F1 11 Tf 54 507 Td () Tj ET
+BT /F1 11 Tf 54 488 Td (- <small> smaller text) Tj ET
+BT /F1 11 Tf 54 469 Td () Tj ET
+BT /F1 11 Tf 54 450 Td (- <sub> subscript text) Tj ET
+BT /F1 11 Tf 54 431 Td () Tj ET
+BT /F1 11 Tf 54 412 Td (- <sup> superscript text) Tj ET
+BT /F1 11 Tf 54 393 Td () Tj ET
+BT /F1 11 Tf 54 374 Td (- <del> deleted text) Tj ET
+BT /F1 11 Tf 54 355 Td () Tj ET
+BT /F1 11 Tf 54 336 Td (- <ins> inserted text) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 20 0 R >>
+endobj
+22 0 obj
+<< /Length 703 >>
+stream
+BT /F1 18 Tf 54 788 Td (9. Cell Padding and Cell Spacing) Tj ET
+BT /F1 11 Tf 54 754 Td (How is cell padding different from cell spacing\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (Cell padding is the space between the cell content and the cell border. Cell spacing) Tj ET
+BT /F1 11 Tf 54 701 Td (is the space between table cells.) Tj ET
+BT /F1 11 Tf 54 682 Td () Tj ET
+BT /F1 12 Tf 54 663 Td (Example:) Tj ET
+BT /F1 11 Tf 54 644 Td (td {) Tj ET
+BT /F1 11 Tf 54 625 Td (padding: 10px;) Tj ET
+BT /F1 11 Tf 54 606 Td (}) Tj ET
+BT /F1 11 Tf 54 587 Td () Tj ET
+BT /F1 11 Tf 54 568 Td (table {) Tj ET
+BT /F1 11 Tf 54 549 Td (border-spacing: 8px;) Tj ET
+BT /F1 11 Tf 54 530 Td (}) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 22 0 R >>
+endobj
+24 0 obj
+<< /Length 610 >>
+stream
+BT /F1 18 Tf 54 788 Td (10. Rowspan and Colspan) Tj ET
+BT /F1 11 Tf 54 754 Td (How can we club rows or columns in an HTML table\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (We use rowspan to join rows and colspan to join columns.) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 12 Tf 54 678 Td (Example:) Tj ET
+BT /F1 11 Tf 54 659 Td (<td rowspan="2">Joined rows</td>) Tj ET
+BT /F1 11 Tf 54 640 Td (<td colspan="2">Joined columns</td>) Tj ET
+BT /F1 11 Tf 54 621 Td () Tj ET
+BT /F1 11 Tf 54 602 Td (NameMarks) Tj ET
+BT /F1 11 Tf 54 583 Td () Tj ET
+BT /F1 11 Tf 54 564 Td (AshaHTMLCSS) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 24 0 R >>
+endobj
+26 0 obj
+<< /Length 631 >>
+stream
+BT /F1 18 Tf 54 788 Td (11. Block and Inline Elements) Tj ET
+BT /F1 11 Tf 54 754 Td (What is the difference between a block-level element and an inline element\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (A block-level element starts on a new line and takes the full available width. An) Tj ET
+BT /F1 11 Tf 54 701 Td (inline element stays in the same line and takes only the needed width.) Tj ET
+BT /F1 11 Tf 54 682 Td () Tj ET
+BT /F1 11 Tf 54 663 Td (Block examples: <div>, <p>, <h1>, <section>.) Tj ET
+BT /F1 11 Tf 54 644 Td () Tj ET
+BT /F1 11 Tf 54 625 Td (Inline examples: <span>, <a>, <b>, <img>.) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 26 0 R >>
+endobj
+28 0 obj
+<< /Length 477 >>
+stream
+BT /F1 18 Tf 54 788 Td (12. Hyperlink) Tj ET
+BT /F1 11 Tf 54 754 Td (How to create a hyperlink in HTML\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (A hyperlink is created using the anchor tag <a> with the href attribute.) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 12 Tf 54 678 Td (Example:) Tj ET
+BT /F1 11 Tf 54 659 Td (<a href="https://www.google.com">Open Google</a>) Tj ET
+BT /F1 11 Tf 54 640 Td () Tj ET
+BT /F1 11 Tf 54 621 Td (Open Google) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 28 0 R >>
+endobj
+30 0 obj
+<< /Length 429 >>
+stream
+BT /F1 18 Tf 54 788 Td (13. Iframe Tag) Tj ET
+BT /F1 11 Tf 54 754 Td (What is the use of an iframe tag\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (The <iframe> tag is used to display another webpage inside the current webpage.) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 12 Tf 54 678 Td (Example:) Tj ET
+BT /F1 11 Tf 54 659 Td (<iframe src="https://example.com" width="400" height="250"></iframe>) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 30 0 R >>
+endobj
+32 0 obj
+<< /Length 508 >>
+stream
+BT /F1 18 Tf 54 788 Td (14. Span Tag) Tj ET
+BT /F1 11 Tf 54 754 Td (What is the use of a span tag\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (The <span> tag is an inline container used to style or select a small part of text.) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 12 Tf 54 678 Td (Example:) Tj ET
+BT /F1 11 Tf 54 659 Td (<p>This is <span class="highlight">important</span> text.</p>) Tj ET
+BT /F1 11 Tf 54 640 Td () Tj ET
+BT /F1 11 Tf 54 621 Td (This is important text.) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 32 0 R >>
+endobj
+34 0 obj
+<< /Length 612 >>
+stream
+BT /F1 18 Tf 54 788 Td (15. Background Image) Tj ET
+BT /F1 11 Tf 54 754 Td (How to insert a picture as the background image of a web page\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (Use the CSS background-image property on the body or any other element.) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 12 Tf 54 678 Td (Example:) Tj ET
+BT /F1 11 Tf 54 659 Td (body {) Tj ET
+BT /F1 11 Tf 54 640 Td (background-image: url\("image.jpg"\);) Tj ET
+BT /F1 11 Tf 54 621 Td (background-size: cover;) Tj ET
+BT /F1 11 Tf 54 602 Td (background-repeat: no-repeat;) Tj ET
+BT /F1 11 Tf 54 583 Td (}) Tj ET
+endstream
+endobj
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 34 0 R >>
+endobj
+36 0 obj
+<< /Length 678 >>
+stream
+BT /F1 18 Tf 54 788 Td (16. Active and Normal Links) Tj ET
+BT /F1 11 Tf 54 754 Td (How are active links different from normal links\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (A normal link is the usual state of a link. An active link is the state when the user) Tj ET
+BT /F1 11 Tf 54 701 Td (is clicking it.) Tj ET
+BT /F1 11 Tf 54 682 Td () Tj ET
+BT /F1 12 Tf 54 663 Td (Example:) Tj ET
+BT /F1 11 Tf 54 644 Td (a:link {) Tj ET
+BT /F1 11 Tf 54 625 Td (color: blue;) Tj ET
+BT /F1 11 Tf 54 606 Td (}) Tj ET
+BT /F1 11 Tf 54 587 Td () Tj ET
+BT /F1 11 Tf 54 568 Td (a:active {) Tj ET
+BT /F1 11 Tf 54 549 Td (color: red;) Tj ET
+BT /F1 11 Tf 54 530 Td (}) Tj ET
+endstream
+endobj
+37 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 36 0 R >>
+endobj
+38 0 obj
+<< /Length 736 >>
+stream
+BT /F1 18 Tf 54 788 Td (17. Text Section Tags) Tj ET
+BT /F1 11 Tf 54 754 Td (What are the different tags to separate sections of text\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (Common tags used to separate text sections are:) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 11 Tf 54 678 Td (- <br> creates a line break.) Tj ET
+BT /F1 11 Tf 54 659 Td () Tj ET
+BT /F1 11 Tf 54 640 Td (- <p> creates a paragraph.) Tj ET
+BT /F1 11 Tf 54 621 Td () Tj ET
+BT /F1 11 Tf 54 602 Td (- <hr> creates a horizontal line.) Tj ET
+BT /F1 11 Tf 54 583 Td () Tj ET
+BT /F1 11 Tf 54 564 Td (- <div> creates a block section.) Tj ET
+BT /F1 11 Tf 54 545 Td () Tj ET
+BT /F1 11 Tf 54 526 Td (- <section> creates a meaningful section.) Tj ET
+endstream
+endobj
+39 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 38 0 R >>
+endobj
+40 0 obj
+<< /Length 565 >>
+stream
+BT /F1 18 Tf 54 788 Td (18. SVG) Tj ET
+BT /F1 11 Tf 54 754 Td (What is SVG\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (SVG stands for Scalable Vector Graphics. It is used to draw vector-based graphics such) Tj ET
+BT /F1 11 Tf 54 701 Td (as circles, lines, icons, and diagrams in HTML.) Tj ET
+BT /F1 11 Tf 54 682 Td () Tj ET
+BT /F1 12 Tf 54 663 Td (Example:) Tj ET
+BT /F1 11 Tf 54 644 Td (<svg width="120" height="80">) Tj ET
+BT /F1 11 Tf 54 625 Td (<circle cx="40" cy="40" r="30" fill="orange" />) Tj ET
+BT /F1 11 Tf 54 606 Td (</svg>) Tj ET
+endstream
+endobj
+41 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 40 0 R >>
+endobj
+42 0 obj
+<< /Length 730 >>
+stream
+BT /F1 18 Tf 54 788 Td (19. HTML vs XHTML) Tj ET
+BT /F1 11 Tf 54 754 Td (What is the difference between HTML and XHTML\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (HTMLXHTML) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 11 Tf 54 678 Td (Less strict syntax.More strict XML-based syntax.) Tj ET
+BT /F1 11 Tf 54 659 Td () Tj ET
+BT /F1 11 Tf 54 640 Td (Some closing tags may be optional.All tags must be properly closed.) Tj ET
+BT /F1 11 Tf 54 621 Td () Tj ET
+BT /F1 11 Tf 54 602 Td (Attribute values may sometimes work without quotes.Attribute values must be quoted.) Tj ET
+BT /F1 11 Tf 54 583 Td () Tj ET
+BT /F1 11 Tf 54 564 Td (Commonly used for modern webpages.Used when XML-style rules are required.) Tj ET
+endstream
+endobj
+43 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 42 0 R >>
+endobj
+44 0 obj
+<< /Length 633 >>
+stream
+BT /F1 18 Tf 54 788 Td (20. Logical and Physical Tags) Tj ET
+BT /F1 11 Tf 54 754 Td (What are logical and physical tags in HTML\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (Logical tags describe the meaning of text. Physical tags describe only the appearance) Tj ET
+BT /F1 11 Tf 54 701 Td (of text.) Tj ET
+BT /F1 11 Tf 54 682 Td () Tj ET
+BT /F1 11 Tf 54 663 Td (Logical TagsPhysical Tags) Tj ET
+BT /F1 11 Tf 54 644 Td () Tj ET
+BT /F1 11 Tf 54 625 Td (<strong>, <em>, <code><b>, <i>, <u>) Tj ET
+BT /F1 11 Tf 54 606 Td () Tj ET
+BT /F1 11 Tf 54 587 Td (Tell why text is important.Tell how text should look.) Tj ET
+endstream
+endobj
+45 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 44 0 R >>
+endobj
+46 0 obj
+<< /Length 648 >>
+stream
+BT /F1 18 Tf 54 788 Td (21. HTML5 New Tags) Tj ET
+BT /F1 11 Tf 54 754 Td (What are the new tags added in HTML5\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (HTML5 introduced many semantic and media tags.) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 11 Tf 54 678 Td (- <header>, <nav>, <main>, <section>, <article>, <aside>, <footer>) Tj ET
+BT /F1 11 Tf 54 659 Td () Tj ET
+BT /F1 11 Tf 54 640 Td (- <audio>, <video>, <source>, <track>) Tj ET
+BT /F1 11 Tf 54 621 Td () Tj ET
+BT /F1 11 Tf 54 602 Td (- <canvas>, <svg>) Tj ET
+BT /F1 11 Tf 54 583 Td () Tj ET
+BT /F1 11 Tf 54 564 Td (- <figure>, <figcaption>, <time>, <mark>) Tj ET
+endstream
+endobj
+47 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 46 0 R >>
+endobj
+48 0 obj
+<< /Length 784 >>
+stream
+BT /F1 18 Tf 54 788 Td (22. Audio and Video) Tj ET
+BT /F1 11 Tf 54 754 Td (How to embed audio and video in a webpage\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (Use the <audio> tag for sound and the <video> tag for video. The controls attribute) Tj ET
+BT /F1 11 Tf 54 701 Td (shows play, pause, and volume controls.) Tj ET
+BT /F1 11 Tf 54 682 Td () Tj ET
+BT /F1 12 Tf 54 663 Td (Example:) Tj ET
+BT /F1 11 Tf 54 644 Td (<audio controls>) Tj ET
+BT /F1 11 Tf 54 625 Td (<source src="song.mp3" type="audio/mpeg">) Tj ET
+BT /F1 11 Tf 54 606 Td (</audio>) Tj ET
+BT /F1 11 Tf 54 587 Td () Tj ET
+BT /F1 11 Tf 54 568 Td (<video controls width="320">) Tj ET
+BT /F1 11 Tf 54 549 Td (<source src="movie.mp4" type="video/mp4">) Tj ET
+BT /F1 11 Tf 54 530 Td (</video>) Tj ET
+endstream
+endobj
+49 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 48 0 R >>
+endobj
+50 0 obj
+<< /Length 697 >>
+stream
+BT /F1 18 Tf 54 788 Td (23. Semantic Elements in HTML5) Tj ET
+BT /F1 11 Tf 54 754 Td (What are semantic elements in HTML5\(c\)) Tj ET
+BT /F1 11 Tf 54 735 Td () Tj ET
+BT /F1 11 Tf 54 716 Td (Semantic elements clearly describe their meaning to the browser and the developer.) Tj ET
+BT /F1 11 Tf 54 697 Td () Tj ET
+BT /F1 11 Tf 54 678 Td (Examples include <header>, <nav>, <main>, <section>, <article>, <aside>, and <footer>.) Tj ET
+BT /F1 11 Tf 54 659 Td () Tj ET
+BT /F1 12 Tf 54 640 Td (Example:) Tj ET
+BT /F1 11 Tf 54 621 Td (<article>) Tj ET
+BT /F1 11 Tf 54 602 Td (<h2>News Title</h2>) Tj ET
+BT /F1 11 Tf 54 583 Td (<p>News content goes here.</p>) Tj ET
+BT /F1 11 Tf 54 564 Td (</article>) Tj ET
+endstream
+endobj
+51 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 50 0 R >>
+endobj
+52 0 obj
+<< /Length 749 >>
+stream
+BT /F1 18 Tf 54 788 Td (24. Canvas and SVG Tags) Tj ET
+BT /F1 11 Tf 54 754 Td (<canvas> is used to draw graphics with JavaScript. It is pixel-based and useful for) Tj ET
+BT /F1 11 Tf 54 739 Td (games, charts, and animations.) Tj ET
+BT /F1 11 Tf 54 720 Td () Tj ET
+BT /F1 11 Tf 54 701 Td (<svg> is used to create vector graphics directly in HTML. It stays clear when resized.) Tj ET
+BT /F1 11 Tf 54 682 Td () Tj ET
+BT /F1 12 Tf 54 663 Td (Example:) Tj ET
+BT /F1 11 Tf 54 644 Td (<canvas id="myCanvas" width="200" height="100"></canvas>) Tj ET
+BT /F1 11 Tf 54 625 Td () Tj ET
+BT /F1 11 Tf 54 606 Td (<svg width="120" height="80">) Tj ET
+BT /F1 11 Tf 54 587 Td (<rect width="100" height="50" fill="green" />) Tj ET
+BT /F1 11 Tf 54 568 Td (</svg>) Tj ET
+endstream
+endobj
+53 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 52 0 R >>
+endobj
+xref
+0 54
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000284 00000 n 
+0000000354 00000 n 
+0000000536 00000 n 
+0000000662 00000 n 
+0000001327 00000 n 
+0000001453 00000 n 
+0000002074 00000 n 
+0000002200 00000 n 
+0000002842 00000 n 
+0000002970 00000 n 
+0000003738 00000 n 
+0000003866 00000 n 
+0000004657 00000 n 
+0000004785 00000 n 
+0000005405 00000 n 
+0000005533 00000 n 
+0000006079 00000 n 
+0000006207 00000 n 
+0000007376 00000 n 
+0000007504 00000 n 
+0000008259 00000 n 
+0000008387 00000 n 
+0000009049 00000 n 
+0000009177 00000 n 
+0000009860 00000 n 
+0000009988 00000 n 
+0000010517 00000 n 
+0000010645 00000 n 
+0000011126 00000 n 
+0000011254 00000 n 
+0000011814 00000 n 
+0000011942 00000 n 
+0000012606 00000 n 
+0000012734 00000 n 
+0000013464 00000 n 
+0000013592 00000 n 
+0000014380 00000 n 
+0000014508 00000 n 
+0000015125 00000 n 
+0000015253 00000 n 
+0000016035 00000 n 
+0000016163 00000 n 
+0000016848 00000 n 
+0000016976 00000 n 
+0000017676 00000 n 
+0000017804 00000 n 
+0000018640 00000 n 
+0000018768 00000 n 
+0000019517 00000 n 
+0000019645 00000 n 
+0000020446 00000 n 
+trailer
+<< /Size 54 /Root 1 0 R >>
+startxref
+20574
+%%EOF
